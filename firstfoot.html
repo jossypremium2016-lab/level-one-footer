@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .footer-back {
+            background-color: #f7f6f4;
+        }
+
+        .footer-back h1 {
+            padding: 20px 150px;
+        }
+
+        .foothead {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 20px;
+            margin-bottom: 20px;
+            padding: 20px 150px;
+            background-color: #f7f6f4;
+        }
+
+        .menu-bar {
+            display: none;
+        }
+
+        .footer-img5 {
+            display: block;
+        }
+        .ourwork {
+         
+            text-align: center;
+                
+            }
+              /* RWD */
+            @media screen and (max-width:480px) {
+                .ourwork{
+                 text-align: center;
+                }
+                .foothead{
+                    flex-wrap: wrap;
+                     padding: 20px 10px;
+                     gap: 20px;
+                }
+                }
+                @media (min-width:481px) and(max-width:768px) {
+                    .foothead{
+                    flex-wrap: wrap;
+                     padding: 20px 0px;
+                     gap: 20px;
+                     /* margin-right: 80%; */
+                }
+        } 
+    </style>
+</head>
+<body>
+     <div class="ourwork">
+        <h1>Our amazing work got noticed by:</h1>
+    </div>
+    <div class="footer-back">
+        <div class="foothead">
+            <div class="footer-img5">
+                <img src="img/download (5).svg" alt=""><br>
+                <a href="">Read the article here</a>
+            </div>
+            <div class="footer-img6">
+                <img src="img/download (6).svg" alt=""><br>
+                <a href="">Read the article here</a>
+            </div>
+            <div class="footer-img7">
+                <img src="img/Techpoint_Logo_ucyvgg.png" alt=""><br>
+                <a href="">Read the article here</a>
+            </div>
+            <div class="footer-img8">
+                <img src="img/download (7).svg" alt=""><br>
+                <a href="">Read the article here</a>
+            </div>
+            <div class="footer-img9">
+                <img src="img/download (8).svg" alt=""><br>
+                <a href="">Read the article here</a>
+            </div>
+            <div>
+                <svg class="menu-bar" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                    <path fill="currentColor" d="M4 17.27v-1h16v1zm0-4.77v-1h16v1zm0-4.77v-1h16v1z" />
+                </svg>
+            </div>
+        </div>
+</body>
+</html>

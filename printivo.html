@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Printivo</title>
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+
+        .first-address {
+            display: flex;
+            background-color: #f7f6f4;
+            justify-content: space-between;
+            margin: 20px 50px;
+
+        }
+
+        .cost-calculation {
+            display: flex;
+            color: #506683;
+
+
+
+        }
+
+        .cost-calculation li a {
+            text-decoration: none;
+
+        }
+
+        .cost-calculation li {
+            list-style: none;
+            padding: 10px 20px;
+
+        }
+
+        .phone-address li a span {
+            text-decoration: none;
+            color: blue;
+        }
+
+        .phone-address li a {
+            text-decoration: none;
+            color: #506683;
+        }
+
+        .phone-address li {
+            list-style: none;
+        }
+
+        .phone-address li button img {
+            height: 15px;
+        }
+
+
+        .location {
+            display: flex;
+            color: #506683;
+        }
+
+        .location li a {
+            text-decoration: none;
+        }
+
+        .location li {
+            list-style: none;
+            padding: 10px 20px;
+        }
+
+        .location li button {
+            border: 1px solid #506683;
+            padding: 10px 20px;
+            border-radius: 20px;
+        }
+
+        .location li button img {
+            height: 15px;
+        }
+
+        .navbar-head {
+            background-color: #ece8d9;
+        }
+
+        .nav-logo {
+            display: flex;
+            justify-content: space-between;
+            margin: 20px 50px;
+        }
+
+        .nav-link {
+            display: flex;
+        }
+
+        .nav-signin {
+            display: flex;
+
+        }
+
+        .nav-link li a {
+            text-decoration: none;
+            color: #506683;
+        }
+
+        .nav-link li {
+            list-style: none;
+            padding: 10px 20px;
+        }
+
+        .nav-signin li a {
+            text-decoration: none;
+            color: #506683;
+
+        }
+
+        .nav-signin li {
+            list-style: none;
+            padding: 10px 20px;
+
+        }
+
+        .nav-signin li span {
+            color: #DB9594;
+            font-weight: 600px;
+        }
+
+        .head {
+            display: flex;
+            justify-content: space-between;
+            margin: 20px 50px;
+        }
+
+        .head-text {
+            padding: 20px 10px;
+        }
+
+        .head-text h1 {
+            font-size: 67.2px;
+            font-weight: 400px;
+            color: #384A62;
+        }
+
+        .head-text span {
+            color: #708095;
+            font-size: 24px;
+            font-weight: 400px;
+        }
+
+        .head-text b {
+            font-size: 16px;
+            color: #384A62;
+            font-weight: 700px;
+        }
+
+        /* .head-text button span{
+            color: #000000;
+            font-weight: 400px;
+            font-size: 24px;
+
+        } */
+        .head-card img {
+            width: 450px;
+
+        }
+
+        .head-btn1 {
+            display: flex;
+            padding: 25px 15px;
+            justify-content: space-between;
+            gap: 200px;
+            background-color: white;
+        }
+
+        .btn-text span {
+            font-weight:0PX;
+            font-size: 16px;
+        }
+
+        .val-shopping {
+            background-color: #f3b1cd;
+            width: 1520px;
+            height: 80px;
+        }
+
+        .val-text {
+            text-align: center;
+            padding: 30px 0px;
+
+        }
+
+        .val-text b {
+            color: #000000;
+            font-size: 17px;
+            font-weight: 700px;
+        }
+
+        .val-text a {
+            color: #000000;
+            font-size: 17px;
+            font-weight: 700px;
+            text-decoration: underline;
+        }
+
+        .val-text a:hover {
+            text-decoration: underline;
+        }
+
+        .popular-products {
+            margin-top: 60px;
+        }
+
+        .popular-products b {
+            margin-left: 50px;
+            color: #384A62;
+            font-size: 40px;
+            font-weight: 300px;
+
+
+        }
+
+        .popular-products a {
+            margin-left: 900px;
+            color: #D77F81;
+            font-size: 16px;
+            font-weight: 600px;
+            font-family: "SF Pro" sans-serif;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="first-address">
+        <ul class="cost-calculation">
+            <li><a href="">cost calculation</a></li>
+            <li><a href="">Discover Stories</a></li>
+            <li><a href="">Track Order</a></li>
+        </ul>
+        <ul class="phone-address">
+            <li><a href="">Need help? Call:</a></li>
+            <li><a href=""><span>+2347069000083 or +2349035000505</span></a></li>
+        </ul>
+        <ul class="location">
+            <li><img src="img printivo/call logo.svg" alt=""></li>
+            <li><button><a href=""><img src="img printivo/nig logo.svg" alt=""></a>
+                    <span>Nigeria</span></button></li>
+            <li><button><a href=""><img src="img printivo/country logo.svg" alt=""></a>
+                    <span>UK</span></button></li>
+        </ul>
+    </div>
+    <div class="navbar-head">
+        <nav class="navbar">
+            <div class="nav-logo">
+                <img src="img printivo/printivo.svg" alt="">
+                <ul class="nav-link">
+                    <li><a href="">All Products</a></li>
+                    <li><a href="">Become Retailler</a></li>
+                    <li><a href="">Merch Store</a></li>
+                    <li><a href="">Market place</a></li>
+                </ul>
+                <ul class="nav-signin">
+                    <li><a href=""><span>Sign In</span></a></li>
+                    <li><a href="">Create Account</a></li>
+                    <li><img src="img printivo/basket.svg" alt=""></li>
+                </ul>
+            </div>
+        </nav>
+        <div class="head">
+            <div class="head-text">
+                <h1>Quality Prints</h1>
+                <span>Shipped to your Doorsteps</span><br><br>
+                <b>What would you like to print today?</b><br>
+                <div class="head-btn">
+                    <button class="head-btn1">
+                        <div class="btn-text"><span>Search for business Cards, T-Shirt Mugs etc</span></div>
+                        <div class="btn-img">
+                            <img src="img printivo/search.svg" alt="">
+                        </div>
+                    </button>
+                </div>
+            </div>
+            <div class="head-card">
+                <img src="img printivo/printivo Card.png" alt="">
+            </div>
+        </div>
+        <div class="val-shopping" id="val-shopping1">
+            <div class="val-text"><b>Valentine's day</b>
+                <a href="">Shop now</a>
+            </div>
+        </div>
+    </div>
+    <div class="popular-products">
+        <b>Popular Products</b>
+        <a href="">See All Products</a>
+        <div class="sec-products1">
+            <div class="line-1">
+<img src="" alt="">
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
